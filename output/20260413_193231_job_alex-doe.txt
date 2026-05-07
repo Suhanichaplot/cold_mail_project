@@ -1,0 +1,23 @@
+Subject: Interest in opportunities - Alex Doe, Backend Engineer
+
+Dear Riya Sharma,
+
+My name is Alex Doe, and I am a Backend Engineer at Acme Labs.
+
+I am reaching out regarding job opportunities in backend engineering. I have 4+ years building high-performance APIs and reducing infra costs by 22 percent.
+
+Could we schedule a quick 15-minute call next week?
+
+If this sounds relevant, I would be happy to share more details or schedule a quick call at your convenience.
+
+I am especially interested in potential roles at TechNova and would value your guidance as a Hiring Manager.
+
+Additional context: Open to remote and hybrid roles.
+
+Thank you for your time and consideration.
+
+Best regards,
+Alex Doe
+Backend Engineer
+Acme Labs
+alex.doe@email.com
